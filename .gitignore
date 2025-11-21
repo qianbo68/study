@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+*.log
+result/
+.vscode/
+test*
+extend/
